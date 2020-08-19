@@ -52,7 +52,7 @@ Note: If you hacking get interrupted don't panic you can just go up and resume i
 - If a Fence is built with admin hatchet and you don't attach a wire to make it a gate after restart you can't reattach a code lock
 
 ## Have Question or Need Help
-[https://discord.gg/SkUkPv4](Join our Discord - and Choose the appropriate role)
+[Join our Discord - and Choose the appropriate role](https://discord.gg/SkUkPv4)
 
 ## Other Info
 Native integration with [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2111160696]Heroes And Bandits[/url], Action are "ExpansionCodeLockTentRaid", "HackExpansionCodeLockDoorRaid", "HackExpansionCodeLockTentRaid"
